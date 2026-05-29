@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Source code:</h1>
+    <div>
+      <pre>
+        <.script>
+
+                  const users = [
+        {
+          username: "shubham dahal",
+          password: "shubham111",
+        },
+        {
+          username: "ramesh",
+          password: "ramesh111",
+        },
+      ];
+
+      function checker() {
+        const inputUsername = window.prompt("Enter username:");
+        const inputPassword = window.prompt("Enter password:");
+
+        const foundUser = users.find(
+          (user) =>
+            user.username === inputUsername && user.password === inputPassword,
+        );
+
+        if (foundUser) {
+          console.log("Login successful");
+        } else {
+          console.log("Invalid username or password");
+        }
+      }
+
+      checker();
+      <.script>
+        </pre>
+    </div>
+    <script>
+      const users = [
+        {
+          username: "shubham dahal",
+          password: "shubham111",
+        },
+        {
+          username: "ramesh",
+          password: "ramesh111",
+        },
+      ];
+
+      function checker() {
+        const inputUsername = window.prompt("Enter username:");
+        const inputPassword = window.prompt("Enter password:");
+
+        const foundUser = users.find(
+          (user) =>
+            user.username === inputUsername && user.password === inputPassword,
+        );
+
+        if (foundUser) {
+          console.log("Login successful");
+        } else {
+          console.log("Invalid username or password");
+        }
+      }
+
+      checker();
+    </script>
+  </body>
+</html>
